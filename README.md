@@ -25,5 +25,3 @@ Reported research metrics are experiment-specific and have not been independentl
 - [LinkedIn](https://www.linkedin.com/in/adithyakumar-sridhar/)
 - [Email](mailto:adithyak.sri01@outlook.com)
 
-## Deployment
-Keep `index.html` and your existing `Adithya_Kumar_Sridhar.webp` in the repository root. Open the HTML locally or enable GitHub Pages via Settings → Pages → Deploy from a branch → main → / (root). No build step is required.

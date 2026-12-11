@@ -26,4 +26,4 @@ Reported research metrics are experiment-specific and have not been independentl
 - [Email](mailto:adithyak.sri01@outlook.com)
 
 ## Deployment
-Keep `index.html` and your existing `Adithya.jpeg` in the repository root. Open the HTML locally or enable GitHub Pages via Settings → Pages → Deploy from a branch → main → / (root). No build step is required.
+Keep `index.html` and your existing `Adithya_Kumar_Sridhar.webp` in the repository root. Open the HTML locally or enable GitHub Pages via Settings → Pages → Deploy from a branch → main → / (root). No build step is required.

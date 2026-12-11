@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Adithya Kumar Sridhar | MSc AI and Data Science (Distinction) | AI, ML, Quantum Computing, Data Engineering, BI and Governance | London, UK" name="description"/>
+<meta content="AI, Generative AI, Quantum Machine Learning, Data Science, MLOps, Data Governance, Power BI, Python, SQL" name="keywords"/>
+<title>Adithya Kumar Sridhar | AI, Data Science &amp; Governance</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2c5282;
+            --accent: #3182ce;
+            --text: #2d3748;
+            --text-light: #718096;
+            --bg: #ffffff;
+            --bg-alt: #f7fafc;
+            --border: #e2e8f0;
+            --success: #38a169;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background: var(--bg);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            cursor: pointer;
+        }
+
+        .mobile-menu span {
+            width: 25px;
+            height: 2px;
+            background: var(--primary);
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 6rem 2rem 4rem;
+            background: linear-gradient(135deg, var(--bg) 0%, var(--bg-alt) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(49, 130, 206, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.25rem;
+            color: var(--secondary);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content .tagline {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.875rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            border: 2px solid var(--primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--secondary);
+            border-color: var(--secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(26, 54, 93, 0.15);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .hero-visual {
+            position: relative;
+        }
+
+        .profile-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            border: 1px solid var(--border);
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .profile-avatar {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .profile-info h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .profile-info p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .contact-details {
+            display: grid; gap: 0.25rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.5rem 0;
+            color: var(--text);
+            font-size: 0.9rem;
+        }
+
+        .contact-icon {
+            width: 20px;
+            height: 20px;
+            color: var(--accent);
+        }
+
+        .contact-item a {
+            color: var(--text);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-header p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        /* About Section */
+        .about {
+            background: var(--bg-alt);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .about-content h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .about-content p {
+            margin-bottom: 1rem;
+            color: var(--text);
+            font-size: 1.05rem;
+        }
+
+        .highlight-box {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+            margin-top: 1.5rem;
+        }
+
+        .highlight-box h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(56, 161, 105, 0.1);
+            color: var(--success);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+
+        .status-badge::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--success);
+            border-radius: 50%;
+        }
+
+        /* Profile Image Styles - NEW */
+        .about-image {
+            position: relative;
+        }
+
+        .profile-photo-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-photo {
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border: 4px solid white;
+            object-fit: cover;
+            aspect-ratio: 3/4;
+        }
+
+        .profile-photo-frame {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: -20px;
+            bottom: -20px;
+            border: 3px solid var(--accent);
+            border-radius: 12px;
+            z-index: -1;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .skill-category h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .skill-tag {
+            background: var(--bg-alt);
+            color: var(--text);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid var(--border);
+            transition: all 0.3s;
+        }
+
+        .skill-tag:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        /* Experience Section */
+        .experience {
+            background: var(--bg-alt);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: var(--border);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            width: 50%;
+            padding: 0 2rem;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            text-align: left;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background: var(--accent);
+            border: 3px solid white;
+            border-radius: 50%;
+            top: 0;
+            box-shadow: 0 0 0 3px var(--accent);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-dot {
+            right: -8px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: -8px;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            position: relative;
+        }
+
+        .timeline-date {
+            font-size: 0.85rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .timeline-title {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .timeline-company {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-content ul {
+            list-style: none;
+            font-size: 0.95rem;
+        }
+
+        .timeline-content li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1rem;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content li {
+            padding-left: 0;
+            padding-right: 1rem;
+        }
+
+        .timeline-content li::before {
+            content: '•';
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content li::before {
+            left: auto;
+            right: 0;
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 1.5rem;
+        }
+
+        .project-category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.9;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .project-body {
+            padding: 1.5rem;
+        }
+
+        .project-description {
+            color: var(--text);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .project-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .project-skill {
+            background: var(--bg-alt);
+            color: var(--secondary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* Education Section */
+        .education {
+            background: var(--bg-alt);
+        }
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .education-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            transition: transform 0.3s;
+        }
+
+        .education-card:hover {
+            transform: translateX(5px);
+        }
+
+        .education-degree {
+            font-size: 1.1rem;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .education-school {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .education-status {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .education-status.completed {
+            background: var(--success);
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .contact-info > p {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--bg-alt);
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--text);
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .contact-method:hover {
+            border-color: var(--accent);
+            transform: translateX(5px);
+        }
+
+        .contact-method-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .contact-method-info h4 {
+            font-size: 1rem;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-method-info p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        footer p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .cta-group {
+                justify-content: center;
+            }
+
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                order: -1;
+                text-align: center;
+                margin-bottom: 2rem;
+            }
+
+            .profile-photo {
+                max-width: 280px;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                padding-left: 50px;
+                text-align: left !important;
+            }
+
+            .timeline-dot {
+                left: 12px !important;
+                right: auto !important;
+            }
+
+            .timeline-item:nth-child(odd) .timeline-content li {
+                padding-left: 1rem;
+                padding-right: 0;
+            }
+
+            .timeline-content li::before {
+                left: 0 !important;
+                right: auto !important;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.75rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-photo {
+                max-width: 240px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        /* Print Styles */
+        @media print {
+            nav, .hero, .contact-form, footer {
+                display: none;
+            }
+
+            section {
+                padding: 2rem 0;
+                page-break-inside: avoid;
+            }
+        }
+    
+section[id]{scroll-margin-top:90px} .hero{min-height:85vh} .project-link{display:inline-block;margin-top:1rem;color:var(--secondary);font-weight:600} .mobile-menu{border:0;background:transparent;padding:10px} :focus-visible{outline:3px solid var(--accent);outline-offset:4px} .hero-stats{flex-wrap:wrap} .stat-label{max-width:160px;display:block} @media(max-width:968px){.nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;background:white;flex-direction:column;padding:1.5rem;gap:1rem;box-shadow:0 5px 15px #0002}} @media(max-width:640px){section,.hero{padding-left:1rem;padding-right:1rem}.skills-grid,.education-grid{grid-template-columns:1fr}.contact-item{overflow-wrap:anywhere}.profile-card{padding:1rem}.hero-stats{gap:1rem}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+</head>
+<body>
+<!-- Navigation -->
+<nav>
+<div class="nav-container">
+<a class="logo" href="#">AKS</a>
+<ul class="nav-links" id="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation" class="mobile-menu" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="hero">
+<div class="hero-container">
+<div class="hero-content animate">
+<h1>Adithya Kumar Sridhar</h1>
+<p class="subtitle">AI &amp; ML Engineering | Data Science | BI &amp; Data Governance | University Lecturer</p>
+<p class="tagline">Engineering intelligence. Governing data. Delivering impact. I connect applied AI, reliable data and commercial insight to solve meaningful problems.</p>
+<div class="hero-stats"><div class="stat"><span class="stat-number">8</span><span class="stat-label">Years of experience</span></div><div class="stat"><span class="stat-number">MSc</span><span class="stat-label">Distinction</span></div><div class="stat"><span class="stat-number">40%</span><span class="stat-label">Less reporting effort</span></div></div>
+<div class="cta-group">
+<a class="btn btn-primary" href="#contact">Get In Touch</a>
+<a class="btn btn-secondary" href="#projects">View Projects</a>
+</div>
+</div>
+<div class="hero-visual animate">
+<div class="profile-card">
+<div class="profile-header">
+<div class="profile-avatar">AK</div>
+<div class="profile-info">
+<h3>Adithya Kumar Sridhar</h3>
+<p>Available for Opportunities</p>
+</div>
+</div>
+<div class="contact-details">
+<div class="contact-item">
+<svg class="contact-icon" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span>London, United Kingdom</span>
+</div>
+<div class="contact-item">
+<svg class="contact-icon" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<a href="mailto:adithyak.sri01@outlook.com">adithyak.sri01@outlook.com</a>
+</div>
+
+<div class="contact-item">
+<svg class="contact-icon" fill="currentColor" viewbox="0 0 24 24">
+<path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+</svg>
+<a href="https://www.linkedin.com/in/adithyakumar-sridhar/" rel="noopener noreferrer" target="_blank">LinkedIn Profile</a>
+</div>
+<div class="contact-item">
+<svg class="contact-icon" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path>
+</svg>
+<a href="https://github.com/adithyaksridhar" rel="noopener noreferrer" target="_blank">GitHub Profile</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="about" id="about">
+<div class="container">
+<div class="section-header">
+<h2>Professional Summary</h2>
+<p>Connecting technical innovation, commercial understanding and academic practice</p>
+</div>
+<div class="about-grid">
+<div class="about-content"><h3>From complex data to meaningful decisions</h3><p>I am a data and AI professional with eight years of experience across analytics, machine learning, business intelligence and data governance. I completed my MSc in Artificial Intelligence and Data Science with Distinction at the University of East London, where I now teach practical Python, analytics and AI as an Hourly Paid Lecturer.</p><p>My experience spans automated ETL, predictive modelling, self-service BI and regulated data quality. My CV records a 40% reduction in manual reporting effort and a 30% reduction in processing errors.</p><div class="highlight-box"><h4>Research and engineering focus</h4><p>Hybrid quantum-classical learning, explainable AI, responsible Generative AI, model evaluation and trustworthy data systems.</p></div><span class="status-badge">Open to full-time data and AI opportunities</span></div>
+<!-- PROFILE PHOTO SECTION -->
+<div class="about-image">
+<div class="profile-photo-container">
+<img alt="Adithya Kumar Sridhar - Data Analyst &amp; AI Professional" class="profile-photo" src="Adithya_Kumar_Sridhar.webp"/>
+<div class="profile-photo-frame"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section id="skills">
+<div class="container">
+<div class="section-header">
+<h2>Core Competencies</h2>
+<p>Technical expertise and professional capabilities</p>
+</div>
+<div class="skills-grid"><div class="skill-category"><h3>AI &amp; Machine Learning</h3><div class="skill-list"><span class="skill-tag">PyTorch</span><span class="skill-tag">Scikit-learn</span><span class="skill-tag">XGBoost</span><span class="skill-tag">LightGBM</span><span class="skill-tag">CNN</span><span class="skill-tag">EfficientNetV2-S</span><span class="skill-tag">ResNet</span><span class="skill-tag">NLP</span><span class="skill-tag">Computer Vision</span><span class="skill-tag">Forecasting</span></div></div><div class="skill-category"><h3>Explainable &amp; Responsible AI</h3><div class="skill-list"><span class="skill-tag">SHAP</span><span class="skill-tag">LIME</span><span class="skill-tag">Grad-CAM</span><span class="skill-tag">GradientSHAP</span><span class="skill-tag">Quantum Parameter Shift Attribution</span><span class="skill-tag">Fairness Assessment</span><span class="skill-tag">Model Cards</span></div></div><div class="skill-category"><h3>MLOps &amp; Model Governance</h3><div class="skill-list"><span class="skill-tag">Model Registry</span><span class="skill-tag">Drift Detection</span><span class="skill-tag">Model Validation</span><span class="skill-tag">Model Versioning</span><span class="skill-tag">Audit Trails</span><span class="skill-tag">Performance Monitoring</span></div></div><div class="skill-category"><h3>Data Engineering</h3><div class="skill-list"><span class="skill-tag">Python</span><span class="skill-tag">SQL</span><span class="skill-tag">PySpark</span><span class="skill-tag">ETL / ELT</span><span class="skill-tag">Dimensional Modelling</span><span class="skill-tag">API Integration</span><span class="skill-tag">Data Migration</span><span class="skill-tag">dbt Awareness</span></div></div><div class="skill-category"><h3>Data Governance</h3><div class="skill-list"><span class="skill-tag">Data Quality</span><span class="skill-tag">Data Lineage</span><span class="skill-tag">Metadata</span><span class="skill-tag">Master Data</span><span class="skill-tag">GDPR</span><span class="skill-tag">Regulatory Reporting</span><span class="skill-tag">Data Stewardship</span></div></div><div class="skill-category"><h3>BI &amp; Customer Analytics</h3><div class="skill-list"><span class="skill-tag">Power BI</span><span class="skill-tag">DAX</span><span class="skill-tag">Power Query</span><span class="skill-tag">RLS</span><span class="skill-tag">Looker Studio</span><span class="skill-tag">GA4</span><span class="skill-tag">GTM</span><span class="skill-tag">RFM</span><span class="skill-tag">CLV</span><span class="skill-tag">A/B Testing</span><span class="skill-tag">Advanced Excel</span></div></div><div class="skill-category"><h3>Generative AI Prototypes</h3><div class="skill-list"><span class="skill-tag">Hybrid Retrieval</span><span class="skill-tag">LLM Routing</span><span class="skill-tag">Agent Guardrails</span><span class="skill-tag">Text-to-SQL</span><span class="skill-tag">LLM Evaluation</span></div></div><div class="skill-category"><h3>Business Analysis &amp; Leadership</h3><div class="skill-list"><span class="skill-tag">Requirements Elicitation</span><span class="skill-tag">Process Mapping</span><span class="skill-tag">UAT</span><span class="skill-tag">Agile</span><span class="skill-tag">JIRA</span><span class="skill-tag">Stakeholder Management</span><span class="skill-tag">Team Leadership</span></div></div></div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="experience" id="experience">
+<div class="container">
+<div class="section-header">
+<h2>Professional Experience</h2>
+<p>Career progression and key achievements</p>
+</div>
+<div class="timeline"><div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2026 – Present</div><h3 class="timeline-title">Hourly Paid Lecturer (HPL)</h3><p class="timeline-company">University of East London, UK</p><ul><li>Deliver practical teaching in Python, data analytics, machine learning and AI.</li><li>Guide students in preprocessing, statistical modelling, predictive analytics and model evaluation.</li><li>Support debugging, data validation and clear communication of analytical findings.</li></ul></div></div><div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2024 – 2025</div><h3 class="timeline-title">Data Analyst and Business Research Consultant</h3><p class="timeline-company">Freelancer · Remote, India</p><ul><li>Automated Python and SQL ETL/ELT pipelines, reducing manual reporting effort by 40%.</li><li>Developed Power BI dashboards with DAX, row-level security and drill-through.</li><li>Built churn, revenue forecasting and risk models with validation and SHAP/LIME explanations.</li><li>Delivered GA4, GTM, A/B testing and customer analytics; led requirements workshops.</li></ul></div></div><div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2018 – 2024</div><h3 class="timeline-title">Special Quality Assurance and Data Integrity Specialist</h3><p class="timeline-company">Kotak Life Insurance, India</p><ul><li>Designed data quality rules, anomaly detection, lineage and audit workflows, reducing processing errors by 30%.</li><li>Supported policy and claims analytics, lapse and risk pricing modelling, and data stewardship.</li><li>Delivered compliance dashboards and data quality scorecards for senior leadership.</li></ul></div></div><div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-date">2016 – 2018</div><h3 class="timeline-title">Team Lead, Operations and Customer Analytics</h3><p class="timeline-company">Flemingo Duty Free, India</p><ul><li>Led a cross-functional team of 15 analysts and operations staff.</li><li>Delivered RFM, CLV and customer behaviour analysis and Power BI dashboards.</li><li>Established consistent data collection, validation and reporting standards.</li></ul></div></div></div>
+</div>
+</section>
+<!-- Projects Section -->
+<section id="projects">
+<div class="container">
+<div class="section-header">
+<h2>Featured Projects</h2>
+<p>Academic and personal projects demonstrating technical capabilities</p>
+</div>
+<div class="projects-grid"><article class="project-card"><div class="project-header"><div class="project-category">MSc dissertation · Quantum ML</div><h3 class="project-title">XQCNN-Crack: Hybrid Quantum-Classical Deep Learning</h3></div><div class="project-body"><p class="project-description">Integrated an 8-qubit variational quantum circuit with EfficientNetV2-S using PennyLane. Dissertation-reported results: 99.00% accuracy, F1 0.9847, versus 75.76% for the classical ablation. These are experiment-specific results, not proof of general quantum advantage.</p><div class="project-skills"><span class="project-skill">PyTorch</span><span class="project-skill">PennyLane</span><span class="project-skill">EfficientNetV2-S</span><span class="project-skill">ResNet-50</span><span class="project-skill">GradientSHAP</span><span class="project-skill">Grad-CAM</span><span class="project-skill">LIME</span></div><p style="margin-top:1rem"><a href="https://github.com/adithyaksridhar?tab=repositories" rel="noopener noreferrer" target="_blank">Explore repositories →</a></p></div></article><article class="project-card"><div class="project-header"><div class="project-category">Big Data · NLP</div><h3 class="project-title">Big Data Sentiment Pipeline</h3></div><div class="project-body"><p class="project-description">PySpark MLlib pipeline for Amazon Kindle reviews with preprocessing, TF-IDF and model evaluation. CV-reported logistic regression accuracy: 95.29%.</p><div class="project-skills"><span class="project-skill">PySpark</span><span class="project-skill">MLlib</span><span class="project-skill">TF-IDF</span><span class="project-skill">Logistic Regression</span><span class="project-skill">Naive Bayes</span></div><p style="margin-top:1rem"><a href="https://github.com/adithyaksridhar?tab=repositories" rel="noopener noreferrer" target="_blank">Explore repositories →</a></p></div></article><article class="project-card"><div class="project-header"><div class="project-category">Generative AI · Prototype</div><h3 class="project-title">Enterprise GenAI Engineering Portfolio</h3></div><div class="project-body"><p class="project-description">Five local prototypes covering hybrid retrieval, model routing, controlled agents, conversational SQL and evaluation. Includes synthetic data and notebook demonstrations. Live LLM integration remains pending.</p><div class="project-skills"><span class="project-skill">RAG</span><span class="project-skill">LLM Gateway</span><span class="project-skill">Guardrails</span><span class="project-skill">Text-to-SQL</span><span class="project-skill">Evaluation</span></div><p style="margin-top:1rem"><a href="https://github.com/adithyaksridhar?tab=repositories" rel="noopener noreferrer" target="_blank">Explore repositories →</a></p></div></article><article class="project-card"><div class="project-header"><div class="project-category">Commercial Analytics · Personal Project</div><h3 class="project-title">Customer Behaviour Prediction and BI Dashboard</h3></div><div class="project-body"><p class="project-description">Combined churn prediction, RFM segmentation and CLV modelling with Power BI, automated refresh, row-level security and A/B test reporting.</p><div class="project-skills"><span class="project-skill">Python</span><span class="project-skill">SQL</span><span class="project-skill">Scikit-learn</span><span class="project-skill">PySpark</span><span class="project-skill">Power BI</span><span class="project-skill">RFM</span><span class="project-skill">CLV</span></div><p style="margin-top:1rem"><a href="https://github.com/adithyaksridhar?tab=repositories" rel="noopener noreferrer" target="_blank">Explore repositories →</a></p></div></article><article class="project-card"><div class="project-header"><div class="project-category">Explainable AI · Research Prototype</div><h3 class="project-title">Explainable AI for Cancer Detection</h3></div><div class="project-body"><p class="project-description">Explores CNN-based medical image classification and Grad-CAM, SHAP and LIME explanations. Research and education only; not clinically validated.</p><div class="project-skills"><span class="project-skill">CNN</span><span class="project-skill">Medical Imaging</span><span class="project-skill">SHAP</span><span class="project-skill">LIME</span><span class="project-skill">Grad-CAM</span></div><p style="margin-top:1rem"><a href="https://github.com/adithyaksridhar?tab=repositories" rel="noopener noreferrer" target="_blank">Explore repositories →</a></p></div></article></div>
+</div>
+</section>
+<!-- Education Section -->
+<section class="education" id="education">
+<div class="container">
+<div class="section-header">
+<h2>Education</h2>
+<p>Academic qualifications and continuous learning</p>
+</div>
+<div class="education-grid">
+<div class="education-card">
+<div class="education-degree">MSc Artificial Intelligence and Data Science</div>
+<div class="education-school">University of East London</div>
+<span class="education-status completed">Completed · Distinction</span>
+</div>
+<div class="education-card">
+<div class="education-degree">M.Tech – Power Electronics and Drives</div>
+<div class="education-school">VIT University</div>
+<span class="education-status completed">Completed 2016</span>
+</div>
+<div class="education-card">
+<div class="education-degree">B.Tech – Electrical and Electronics Engineering</div>
+<div class="education-school">Bharath University</div>
+<span class="education-status completed">Completed 2013</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section id="contact">
+<div class="container">
+<div class="section-header">
+<h2>Get In Touch</h2>
+<p>Let's discuss how I can contribute to your data and AI initiatives</p>
+</div>
+<div class="contact-grid">
+<div class="contact-info">
+<h3>Contact Information</h3>
+<p>Open to full-time AI and ML engineering, data science, data analytics, business intelligence, data engineering and governance opportunities, as well as research collaboration.</p>
+<div class="contact-methods">
+<a class="contact-method" href="mailto:adithyak.sri01@outlook.com">
+<div class="contact-method-icon">✉</div>
+<div class="contact-method-info">
+<h4>Email</h4>
+<p>adithyak.sri01@outlook.com</p>
+</div>
+</a>
+
+<a class="contact-method" href="https://www.linkedin.com/in/adithyakumar-sridhar/" rel="noopener noreferrer" target="_blank">
+<div class="contact-method-icon">in</div>
+<div class="contact-method-info">
+<h4>LinkedIn</h4>
+<p>linkedin.com/in/adithyakumar-sridhar</p>
+</div>
+</a>
+<div class="contact-method" style="cursor: default;">
+<div class="contact-method-icon">📍</div>
+<div class="contact-method-info">
+<h4>Location</h4>
+<p>London, United Kingdom</p>
+</div>
+</div>
+</div>
+</div>
+<div class="contact-form"><h3>Let’s build something meaningful.</h3><p>For hiring, research or technical collaboration, contact me directly by email or LinkedIn.</p><p style="margin-top:1.5rem"><a class="btn btn-primary" href="mailto:adithyak.sri01@outlook.com">Email me</a></p></div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer>
+<div class="social-links">
+<a href="https://www.linkedin.com/in/adithyakumar-sridhar/" rel="noopener noreferrer" target="_blank" title="LinkedIn">in</a>
+<a href="https://github.com/adithyaksridhar" rel="noopener noreferrer" target="_blank" title="GitHub">GH</a>
+<a href="mailto:adithyak.sri01@outlook.com" title="Email">@</a>
+</div>
+<p>© 2026 Adithya Kumar Sridhar. All rights reserved.</p>
+<p style="margin-top: 0.5rem; font-size: 0.8rem;">Built with HTML, CSS &amp; JavaScript</p>
+</footer>
+<script>const menu=document.querySelector('.mobile-menu'); const links=document.querySelector('.nav-links'); menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));}); links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));</script>
+</body>
+</html>
